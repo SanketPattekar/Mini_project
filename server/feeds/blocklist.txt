@@ -1,0 +1,10 @@
+# NexGuard Local Threat & Phishing Test Blocklist
+# Safe testing URLs & synthetic phishing/scam simulation domains
+testsafebrowsing.appspot.com
+malware.testing.google.test
+phishing.testing.google.test
+eicar.org
+paypa1-verify-login.tk
+free-gift-claim-winner.xyz
+secure-kyc-update-alert.top
+instant-loan-approval-verify.icu

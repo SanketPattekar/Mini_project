@@ -1,0 +1,6 @@
+{
+  "name": "NexGuard",
+  "description": "Static file, APK, URL, and QR inspection with per-check coverage and plain-text scam report draft preparation. Never executes files or visits links.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
